@@ -1,0 +1,24 @@
+{
+  "name": "sainte-aurelie-opus-viii",
+  "version": "4.3.0",
+  "description": "Opus VIII v4.1 — procedural High-Gothic cathedral, Quartier Saint-Michel, and the Blender-built heritage windmill_1574 (fixed) embedded in one interactive HTML.",
+  "main": "index.html",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node tools/check.mjs http://127.0.0.1:8792/index.html?view=hero&ui=0&rotate=0 shots/check_hero.png",
+    "export": "node tools/export_glb.mjs http://127.0.0.1:8792/index.html?view=hero&ui=0&rotate=0 exports"
+  },
+  "keywords": [
+    "threejs",
+    "procedural",
+    "gothic",
+    "cathedral",
+    "webgl",
+    "glTF"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "esbuild": "^0.24.0",
+    "three": "^0.170.0"
+  }
+}
